@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #2e2e2e;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-weight: 600;
+  color: #16325c;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d8dde6;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #1589ee;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn.primary {
+  background-color: #1589ee;
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #0f6fcc;
+}
+
+.btn.secondary {
+  background-color: #e5e5e5;
+}
+
+.btn.danger {
+  background-color: #d4504c;
+  color: white;
+}
+
+.ticket {
+  border: 1px solid #e0e5ee;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.OPEN {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.status.IN_PROGRESS {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status.CLOSED {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+#toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 18px;
+  border-radius: 6px;
+  color: white;
+  display: none;
+}
+
+#toast.success {
+  background-color: #2e844a;
+}
+
+#toast.error {
+  background-color: #ba0517;
+}
+
+.form-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+textarea {
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #d8dde6;
+  border-radius: 6px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+textarea:focus {
+  border-color: #1589ee;
+  outline: none;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}

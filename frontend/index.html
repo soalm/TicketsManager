@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciador de Tickets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Gerenciador de Tickets</h1>
+    </header>
+
+    <section class="card">
+        <h2>Criar Novo Ticket</h2>
+
+        <div class="form-vertical">
+            <label for="title">Título</label>
+            <input type="text" id="title" placeholder="Digite o título do chamado">
+
+            <label for="description">Descrição</label>
+            <textarea id="description" placeholder="Descreva o problema com mais detalhes"></textarea>
+
+            <div class="form-actions">
+                <button class="btn primary" onclick="createTicket()">
+                    Criar Ticket
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Chamados</h2>
+        <div id="ticketList"></div>
+    </section>
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
