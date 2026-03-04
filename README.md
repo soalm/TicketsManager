@@ -1,10 +1,9 @@
-# Ticket Management System
+# Gerenciamento de Tickets
 
 Sistema simples de gerenciamento de chamados técnicos desenvolvido como
 desafio prático Full Stack.
 
-O projeto simula um sistema interno corporativo inspirado em cenários
-comuns encontrados em ambientes Salesforce.
+O projeto simula um sistema interno corporativo para gestão de tickets.
 
 ---
 
@@ -35,7 +34,7 @@ comuns encontrados em ambientes Salesforce.
 1.  Clone o repositório:
 
 ```bash
-git clone <url-do-repo>
+git clone https://github.com/soalm/TicketsManager.git
 ```
 
 2.  Acesse a pasta do projeto:
@@ -87,7 +86,6 @@ npx serve
 
 - Criar ticket
 - Listar tickets
-- Buscar ticket por ID
 - Atualizar status
 - Excluir ticket
 - Validação com DTO
@@ -101,7 +99,6 @@ npx serve
 - Atualização de status
 - Exclusão de ticket
 - Feedback visual (toast)
-- Interface minimalista com foco em UX
 
 ---
 
@@ -111,14 +108,3 @@ npx serve
 - Uso de DTO para evitar exposição direta da entidade
 - Tratamento centralizado de exceções
 - Testes unitários utilizando Mockito
-- Separação clara entre front-end e back-end
-
----
-
-## 🔮 Melhorias Futuras
-
-- Paginação de tickets
-- Filtro por status
-- Testes de integração
-- Deploy em nuvem
-- Autenticação e autorização
